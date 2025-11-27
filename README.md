@@ -1,1 +1,1 @@
-# cs-gy-9223-cloud-security
+# CS-GY 9223: Cloud Security - Final Project
