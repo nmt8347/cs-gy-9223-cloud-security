@@ -11,7 +11,7 @@ resource "aws_budgets_budget" "basic_40_USD" {
 resource "aws_budgets_budget" "basic_50_USD" {
   name         = "Monthly Cost - $50"
   budget_type  = "COST"
-  limit_amount = "50"                   # Likely a copy-paste error; should be 50
+  limit_amount = "50"
   limit_unit   = "USD"
   time_unit    = "MONTHLY"
 }
